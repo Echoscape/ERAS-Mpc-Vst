@@ -26,7 +26,7 @@ Each zip holds all seven plugin folders. Standalone MPC: copy them into **VST2 P
 | ERAs 1990s | [Eras-1990s---Echoscape-MPC-VST](https://github.com/Echoscape/Eras-1990s---Echoscape-MPC-VST) | xerox and duct tape, rusty grunge pedals with taped stencil labels, a stencil 4-track. |
 | ERAs 2000s | [Eras-2000s---Echoscape-MPC-VST](https://github.com/Echoscape/Eras-2000s---Echoscape-MPC-VST) | brushed metal and chrome, LCD glitch pedals, a hard disk and tape master. |
 | ERAs 2010s | [Eras-2010s---Echoscape-MPC-VST](https://github.com/Echoscape/Eras-2010s---Echoscape-MPC-VST) | pastel vaporwave, boutique brushed-metal pedals with tube windows, a cassette-and-laptop master. |
-| ERAs 2020s | (in this repo) | aurora glass, holographic wireframe pedals, a neon tube amp head, a glitch cab and a neon tape deck. |
+| ERAs 2020s | [ERAS-2020-MPC-VSYPT](https://github.com/Echoscape/ERAS-2020-MPC-VSYPT) | aurora glass, holographic wireframe pedals, a neon tube amp head, a glitch cab and a neon tape deck. |
 
 ![ERAs 1960s](images/eras-1960s-main.png)
 ![ERAs 1970s](images/eras-1970s-main.png)
