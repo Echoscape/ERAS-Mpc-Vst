@@ -1,0 +1,16 @@
+{
+ "knobs": {
+  "glow": {
+   "type": "arc",
+   "colour": "78ffd2"
+  }
+ },
+ "pages": {
+  "*": {
+   "knob": "glow"
+  }
+ },
+ "stomp": "78ffd2",
+ "rocker": "78ffd2",
+ "frames": 64
+}

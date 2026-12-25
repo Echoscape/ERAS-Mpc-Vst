@@ -1,0 +1,16 @@
+{
+ "knobs": {
+  "segment": {
+   "type": "segment",
+   "colour": "7ec8ff"
+  }
+ },
+ "pages": {
+  "*": {
+   "knob": "segment"
+  }
+ },
+ "stomp": "7ec8ff",
+ "rocker": "7ec8ff",
+ "frames": 64
+}
